@@ -1,0 +1,2 @@
+rootProject.name = 'PolyglotS33H1'
+include ':app'
