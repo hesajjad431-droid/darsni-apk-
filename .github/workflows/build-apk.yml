@@ -32,6 +32,7 @@ jobs:
 
       - name: Build APK with Buildozer
         run: |
+          yes | buildozer init || true
           yes | buildozer -v android debug
 
       - name: Upload APK artifact
